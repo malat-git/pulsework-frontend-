@@ -16,8 +16,7 @@ import Profile from "./pages/Profile";
 import ActivityHistory from "./pages/ActivityHistory";
 import socket from "./socket";
 
-const API = "http://localhost:5000";
-
+const API = import.meta.env.VITE_API_URL;
 function App() {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
