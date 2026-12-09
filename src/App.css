@@ -1,0 +1,125 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #ffffff;
+}
+
+.app-container {
+  min-height: 100vh;
+  padding: 30px 4%;
+}
+
+/* Top Banner */
+
+.top-banner {
+  height: 40px;
+  border: 1px solid #cbd0d6;
+  background: #f1f3f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  font-size: 11px;
+  color: #737b88;
+}
+
+.fm-label {
+  position: absolute;
+  right: 12px;
+  background: #24466b;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 5px;
+}
+
+/* Login Card */
+
+.login-card {
+  width: 350px;
+  max-width: 100%;
+  margin: 35px auto;
+  padding: 28px 22px;
+  border: 1px solid #9ca3af;
+  border-radius: 12px;
+  box-shadow: 0 2px 5px #00000012;
+}
+
+.login-card h2 {
+  text-align: center;
+  color: #1c2939;
+  margin-bottom: 30px;
+  font-size: 23px;
+}
+
+.login-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-card label {
+  font-size: 13px;
+  margin-bottom: 7px;
+  color: #303b49;
+}
+
+.login-card input {
+  padding: 12px;
+  border: 1px solid #aeb6c1;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  outline: none;
+}
+
+.login-card input:focus {
+  border-color: #24466b;
+}
+
+.login-card button {
+  background: #24466b;
+  color: white;
+  padding: 13px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.login-card button:hover {
+  background: #193550;
+}
+
+.error-message {
+  color: #a83232;
+  font-size: 12px;
+  margin-bottom: 12px;
+}
+
+.signup-text {
+  text-align: center;
+  margin-top: 25px;
+  font-size: 12px;
+  color: #555;
+}
+
+.signup-text a {
+  color: #24466b;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 480px) {
+  .app-container {
+    padding: 15px;
+  }
+
+  .login-card {
+    margin-top: 45px;
+  }
+}
